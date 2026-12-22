@@ -1,15 +1,80 @@
-### Flutter Libraries Utilized
+<div align="right">
 
-Here are the Flutter libraries utilized in this project:
+**English** · [Bahasa Indonesia](README.id.md)
 
-- **cupertino_icons:** Cupertino Icons provides icons that align with the iOS design language, enabling you to achieve a consistent appearance with the iOS platform and enhance the look of your app.
+</div>
 
-- **dotted_line:** Dotted Line is a library that offers a widget for drawing dotted lines with various customization options. You can use this widget to create separators, borders, or other visual effects for your app.
+# Udara: travel booking home screen
 
-- **flutter_svg:** Flutter SVG allows you to display and manipulate Scalable Vector Graphics (SVG) in your app. You can use this library to load SVG files from assets, network, or strings, and customize their color, size, alignment, and more.
+[![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)](#tech-stack)
+[![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)](#tech-stack)
 
-- **google_fit:** Google Fit provides a plugin that connects to the Google Fit API, allowing you to access fitness data from your app. You can use this library to read and write fitness data, including steps, calories, distance, heart rate, and more.
+Udara is the home screen of a travel booking app. Tabs switch between flights, hotels, trains, ships and shuttles, and a bottom bar leads to explore, booking and inbox.
 
-- **google_fonts:** Google Fonts enables you to use fonts from Google Fonts, a free service offering a vast selection of high-quality fonts. You can dynamically download and apply these fonts without needing to include font assets in your app.
+**Product form:** a single-screen Flutter app. It is a UI study.
 
-[Instagram Posted](https://www.instagram.com/p/CzGlaZWSo3N/)
+## Table of contents
+
+- [Background](#background)
+- [Features](#features)
+- [Architecture](#architecture)
+- [Tech stack](#tech-stack)
+- [Testing](#testing)
+- [Status](#status)
+- [Getting started](#getting-started)
+- [Author](#author)
+
+## Background
+
+This project practises a busy travel home screen with transport tabs, a search card and a dotted-line ticket style.
+
+## Features
+
+**Home**
+- Transport tabs for Flight, Hotels, Trains, Ship and Shuttle.
+- Search card.
+- Bottom bar for Explore, Booking and Inbox.
+
+## Architecture
+
+```mermaid
+flowchart LR
+    U["User"] --> S["Flutter screens"]
+    S --> W["Shared widgets and theme"]
+    S --> D["Sample data in Dart<br/>no back end"]
+```
+
+## Tech stack
+
+| Layer | Technology |
+| --- | --- |
+| Language and framework | Flutter, Dart (SDK `>=3.1.0 <4.0.0`) |
+| Interface | flutter_svg, Google Fonts |
+
+## Testing
+
+No project tests yet. The only test is the counter test that `flutter create` generates, and it does not match this app.
+
+## Status
+
+A UI slicing project for practice and portfolio. Screens run on static sample data: there is no back end, real sign-in or payment, and the code is not production ready.
+
+## Getting started
+
+### Requirements
+
+- Flutter 3.13 or a later 3.x release (Dart SDK `>=3.1.0 <4.0.0`)
+
+### Run
+
+```bash
+git clone https://github.com/Rizky28eka/udara.git
+cd udara
+flutter pub get
+flutter run
+```
+
+## Author
+
+**Rizky Eka Haryadi**  
+[GitHub](https://github.com/Rizky28eka) · [LinkedIn](https://www.linkedin.com/in/rizky28eka/) · [Portfolio](https://heyeka.io)
